@@ -17,3 +17,7 @@ This repository contains the HR Attendance Management System project package (`h
 ## Credit
 
 Created by **Abdalmahmoud** ([@abdalmahmoud-adil-alnoor](https://github.com/abdalmahmoud-adil-alnoor)).
+
+## Portfolio
+
+Project page: [HR and Attendance Management System by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/hr-attendance-management-system/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/hr-attendance-management-system/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
