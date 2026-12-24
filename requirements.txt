@@ -1,0 +1,2 @@
+# No third party packages required. Python 3.10 or newer standard library only.
+# Developed by Abdalmahmoud Adil Alnoor Suliman
